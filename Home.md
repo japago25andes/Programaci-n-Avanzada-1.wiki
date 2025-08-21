@@ -25,11 +25,11 @@ Que el estudiante identifique, configure y manipule componentes GUI (**Button, L
    - Breve descripción de su uso principal.  
    - Un ejemplo práctico donde podría utilizarse.  
 
-👉 **Producto esperado**: Una lista de 8–10 componentes con su función básica y aplicación práctica.
+**Producto esperado**: Una lista de 8–10 componentes con su función básica y aplicación práctica.
 
 ---
 
-## 📍 Parte 2: Ejercicio Guiado
+## Parte 2: Ejercicio Guiado
 
 En **Visual Studio** o en un entorno web simple (HTML/JS), cada estudiante debe:
 
@@ -48,11 +48,11 @@ En **Visual Studio** o en un entorno web simple (HTML/JS), cada estudiante debe:
      `"Hola, [nombre ingresado]"`  
    - Si el TextBox está vacío, el Button debe **deshabilitarse**.  
 
-👉 **Producto esperado**: Una interfaz funcional que reaccione a la entrada del usuario.
+**Producto esperado**: Una interfaz funcional que reaccione a la entrada del usuario.
 
 ---
 
-## 📍 Parte 3: Retos de Inter-relación
+## Parte 3: Retos de Inter-relación
 
 Ahora deberán aplicar la **interrelación de componentes**. Se asignan retos prácticos:
 
@@ -60,11 +60,11 @@ Ahora deberán aplicar la **interrelación de componentes**. Se asignan retos pr
 - **Reto B**: Al mover el mouse sobre el botón “Saludar”, el **color del botón** debe cambiar temporalmente.  
 - **Reto C (avanzado)**: Crear un **contador interactivo** con dos botones (“+1” y “-1”) y un Label que muestre el valor.  
 
-👉 **Producto esperado**: Código funcionando que evidencie la comunicación entre **Button, Label y TextBox**.
+**Producto esperado**: Código funcionando que evidencie la comunicación entre **Button, Label y TextBox**.
 
 ---
 
-## 📍 Parte 4: Reflexión y Cierre
+## Parte 4: Reflexión y Cierre
 
 En plenaria:
 
