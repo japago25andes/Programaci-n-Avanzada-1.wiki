@@ -8,7 +8,7 @@ Que el estudiante identifique, configure y manipule componentes GUI (**Button, L
 ## Parte 1: Exploración y Socialización (Ampliada)
 
 1. **Trabajo en parejas.**  
-2. Los estudiantes deben **buscar en Visual Studio (o investigar en línea)** otros **8 a 10 componentes GUI** diferentes a Button, Label y TextBox.  
+2. Los estudiantes deben **buscar en (bootstrap)[https://getbootstrap.com/docs/5.3/components/buttons/] (o investigar en línea)** otros **8 a 10 componentes GUI** diferentes a Button, Label y TextBox.  
    Ejemplos:  
    - CheckBox  
    - RadioButton  
